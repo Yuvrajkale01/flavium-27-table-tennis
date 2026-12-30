@@ -1,0 +1,790 @@
+{
+  "id": "team",
+  "title": "FLAVIUM '27 - TABLE TENNIS (BOYS)",
+  "categoryLabel": "Team Championship",
+  "subtitle": "22 Teams • 12 play Round 1 (6 matches) • 10 Byes • 21 Matches",
+  "pdfUrl": "/draws/FLAVIUM-27-Team-Draw.pdf",
+  "totalParticipants": 22,
+  "totalMatches": 21,
+  "rounds": [
+    {
+      "key": "round1",
+      "label": "Round 1",
+      "matchNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "key": "prequarter",
+      "label": "Pre-quarter",
+      "matchNumbers": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "key": "quarterfinal",
+      "label": "Quarter-final",
+      "matchNumbers": [
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "key": "semifinal",
+      "label": "Semi-final",
+      "matchNumbers": [
+        19,
+        20
+      ]
+    },
+    {
+      "key": "final",
+      "label": "Final",
+      "matchNumbers": [
+        21
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "pos": 1,
+      "name": "3rd Year B.Tech IT",
+      "group": "A",
+      "bye": true
+    },
+    {
+      "pos": 2,
+      "name": "1st Year B.Tech IT",
+      "group": "A",
+      "bye": true
+    },
+    {
+      "pos": 3,
+      "name": "1st Year B.Tech CS DS",
+      "group": "A",
+      "bye": false
+    },
+    {
+      "pos": 4,
+      "name": "1st Year B.Tech AIML (T1)",
+      "group": "A",
+      "bye": false
+    },
+    {
+      "pos": 5,
+      "name": "3rd Year MBA Tech CE (T2)",
+      "group": "A",
+      "bye": false
+    },
+    {
+      "pos": 6,
+      "name": "2nd Year B.Tech CS (T1)",
+      "group": "A",
+      "bye": false
+    },
+    {
+      "pos": 7,
+      "name": "2nd Year B.Tech IT",
+      "group": "B",
+      "bye": false
+    },
+    {
+      "pos": 8,
+      "name": "1st Year MBA Tech CE (T1)",
+      "group": "B",
+      "bye": false
+    },
+    {
+      "pos": 9,
+      "name": "1st Year B.Tech AIML (T2)",
+      "group": "B",
+      "bye": true
+    },
+    {
+      "pos": 10,
+      "name": "2nd Year MBA Tech CE",
+      "group": "B",
+      "bye": true
+    },
+    {
+      "pos": 11,
+      "name": "3rd Year B.Tech AIML (T1)",
+      "group": "B",
+      "bye": true
+    },
+    {
+      "pos": 12,
+      "name": "3rd Year MBA Tech CE (T1)",
+      "group": "C",
+      "bye": true
+    },
+    {
+      "pos": 13,
+      "name": "2nd Year B.Tech CE",
+      "group": "C",
+      "bye": true
+    },
+    {
+      "pos": 14,
+      "name": "1st Year MBA Tech CE (T2)",
+      "group": "C",
+      "bye": false
+    },
+    {
+      "pos": 15,
+      "name": "1st Year B.Tech CS (T1)",
+      "group": "C",
+      "bye": false
+    },
+    {
+      "pos": 16,
+      "name": "2nd Year B.Tech AIML",
+      "group": "C",
+      "bye": false
+    },
+    {
+      "pos": 17,
+      "name": "1st Year B.Tech CS (T2)",
+      "group": "C",
+      "bye": false
+    },
+    {
+      "pos": 18,
+      "name": "2nd Year B.Tech CS DS",
+      "group": "D",
+      "bye": false
+    },
+    {
+      "pos": 19,
+      "name": "3rd Year B.Tech CS (T2)",
+      "group": "D",
+      "bye": false
+    },
+    {
+      "pos": 20,
+      "name": "3rd Year B.Tech AIML (T2)",
+      "group": "D",
+      "bye": true
+    },
+    {
+      "pos": 21,
+      "name": "2nd Year B.Tech CS (T2)",
+      "group": "D",
+      "bye": true
+    },
+    {
+      "pos": 22,
+      "name": "3rd Year B.Tech CS (T1)",
+      "group": "D",
+      "bye": true
+    }
+  ],
+  "matches": {
+    "1": {
+      "matchNumber": 1,
+      "roundKey": "round1",
+      "roundLabel": "Round 1",
+      "group": "A",
+      "slotA": {
+        "type": "entry",
+        "pos": 3,
+        "name": "1st Year B.Tech CS DS",
+        "bye": false
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 4,
+        "name": "1st Year B.Tech AIML (T1)",
+        "bye": false
+      },
+      "sideA": "1st Year B.Tech CS DS",
+      "sideB": "1st Year B.Tech AIML (T1)",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 8,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "2": {
+      "matchNumber": 2,
+      "roundKey": "round1",
+      "roundLabel": "Round 1",
+      "group": "A",
+      "slotA": {
+        "type": "entry",
+        "pos": 5,
+        "name": "3rd Year MBA Tech CE (T2)",
+        "bye": false
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 6,
+        "name": "2nd Year B.Tech CS (T1)",
+        "bye": false
+      },
+      "sideA": "3rd Year MBA Tech CE (T2)",
+      "sideB": "2nd Year B.Tech CS (T1)",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 8,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "3": {
+      "matchNumber": 3,
+      "roundKey": "round1",
+      "roundLabel": "Round 1",
+      "group": "B",
+      "slotA": {
+        "type": "entry",
+        "pos": 7,
+        "name": "2nd Year B.Tech IT",
+        "bye": false
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 8,
+        "name": "1st Year MBA Tech CE (T1)",
+        "bye": false
+      },
+      "sideA": "2nd Year B.Tech IT",
+      "sideB": "1st Year MBA Tech CE (T1)",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 9,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "4": {
+      "matchNumber": 4,
+      "roundKey": "round1",
+      "roundLabel": "Round 1",
+      "group": "C",
+      "slotA": {
+        "type": "entry",
+        "pos": 14,
+        "name": "1st Year MBA Tech CE (T2)",
+        "bye": false
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 15,
+        "name": "1st Year B.Tech CS (T1)",
+        "bye": false
+      },
+      "sideA": "1st Year MBA Tech CE (T2)",
+      "sideB": "1st Year B.Tech CS (T1)",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 12,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "5": {
+      "matchNumber": 5,
+      "roundKey": "round1",
+      "roundLabel": "Round 1",
+      "group": "C",
+      "slotA": {
+        "type": "entry",
+        "pos": 16,
+        "name": "2nd Year B.Tech AIML",
+        "bye": false
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 17,
+        "name": "1st Year B.Tech CS (T2)",
+        "bye": false
+      },
+      "sideA": "2nd Year B.Tech AIML",
+      "sideB": "1st Year B.Tech CS (T2)",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 12,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "6": {
+      "matchNumber": 6,
+      "roundKey": "round1",
+      "roundLabel": "Round 1",
+      "group": "D",
+      "slotA": {
+        "type": "entry",
+        "pos": 18,
+        "name": "2nd Year B.Tech CS DS",
+        "bye": false
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 19,
+        "name": "3rd Year B.Tech CS (T2)",
+        "bye": false
+      },
+      "sideA": "2nd Year B.Tech CS DS",
+      "sideB": "3rd Year B.Tech CS (T2)",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 13,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "7": {
+      "matchNumber": 7,
+      "roundKey": "prequarter",
+      "roundLabel": "Pre-quarter",
+      "group": "A",
+      "slotA": {
+        "type": "entry",
+        "pos": 1,
+        "name": "3rd Year B.Tech IT",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 2,
+        "name": "1st Year B.Tech IT",
+        "bye": true
+      },
+      "sideA": "3rd Year B.Tech IT",
+      "sideB": "1st Year B.Tech IT",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 15,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "8": {
+      "matchNumber": 8,
+      "roundKey": "prequarter",
+      "roundLabel": "Pre-quarter",
+      "group": "A",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 1
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 2
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 15,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "9": {
+      "matchNumber": 9,
+      "roundKey": "prequarter",
+      "roundLabel": "Pre-quarter",
+      "group": "B",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 3
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 9,
+        "name": "1st Year B.Tech AIML (T2)",
+        "bye": true
+      },
+      "sideA": null,
+      "sideB": "1st Year B.Tech AIML (T2)",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 16,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "10": {
+      "matchNumber": 10,
+      "roundKey": "prequarter",
+      "roundLabel": "Pre-quarter",
+      "group": "B",
+      "slotA": {
+        "type": "entry",
+        "pos": 10,
+        "name": "2nd Year MBA Tech CE",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 11,
+        "name": "3rd Year B.Tech AIML (T1)",
+        "bye": true
+      },
+      "sideA": "2nd Year MBA Tech CE",
+      "sideB": "3rd Year B.Tech AIML (T1)",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 16,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "11": {
+      "matchNumber": 11,
+      "roundKey": "prequarter",
+      "roundLabel": "Pre-quarter",
+      "group": "C",
+      "slotA": {
+        "type": "entry",
+        "pos": 12,
+        "name": "3rd Year MBA Tech CE (T1)",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 13,
+        "name": "2nd Year B.Tech CE",
+        "bye": true
+      },
+      "sideA": "3rd Year MBA Tech CE (T1)",
+      "sideB": "2nd Year B.Tech CE",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 17,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "12": {
+      "matchNumber": 12,
+      "roundKey": "prequarter",
+      "roundLabel": "Pre-quarter",
+      "group": "C",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 4
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 5
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 17,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "13": {
+      "matchNumber": 13,
+      "roundKey": "prequarter",
+      "roundLabel": "Pre-quarter",
+      "group": "D",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 6
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 20,
+        "name": "3rd Year B.Tech AIML (T2)",
+        "bye": true
+      },
+      "sideA": null,
+      "sideB": "3rd Year B.Tech AIML (T2)",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 18,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "14": {
+      "matchNumber": 14,
+      "roundKey": "prequarter",
+      "roundLabel": "Pre-quarter",
+      "group": "D",
+      "slotA": {
+        "type": "entry",
+        "pos": 21,
+        "name": "2nd Year B.Tech CS (T2)",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 22,
+        "name": "3rd Year B.Tech CS (T1)",
+        "bye": true
+      },
+      "sideA": "2nd Year B.Tech CS (T2)",
+      "sideB": "3rd Year B.Tech CS (T1)",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 18,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "15": {
+      "matchNumber": 15,
+      "roundKey": "quarterfinal",
+      "roundLabel": "Quarter-final",
+      "group": "A",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 7
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 8
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 19,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "16": {
+      "matchNumber": 16,
+      "roundKey": "quarterfinal",
+      "roundLabel": "Quarter-final",
+      "group": "B",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 9
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 10
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 19,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "17": {
+      "matchNumber": 17,
+      "roundKey": "quarterfinal",
+      "roundLabel": "Quarter-final",
+      "group": "C",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 11
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 12
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 20,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "18": {
+      "matchNumber": 18,
+      "roundKey": "quarterfinal",
+      "roundLabel": "Quarter-final",
+      "group": "D",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 13
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 14
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 20,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "19": {
+      "matchNumber": 19,
+      "roundKey": "semifinal",
+      "roundLabel": "Semi-final",
+      "group": "KNOCKOUT",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 15
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 16
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 21,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "20": {
+      "matchNumber": 20,
+      "roundKey": "semifinal",
+      "roundLabel": "Semi-final",
+      "group": "KNOCKOUT",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 17
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 18
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 21,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "21": {
+      "matchNumber": 21,
+      "roundKey": "final",
+      "roundLabel": "Final",
+      "group": "KNOCKOUT",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 19
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 20
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": null,
+      "nextSlot": null,
+      "updatedAt": null
+    }
+  },
+  "champion": null,
+  "updatedAt": null
+}

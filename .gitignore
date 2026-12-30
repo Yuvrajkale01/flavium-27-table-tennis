@@ -1,0 +1,21 @@
+# Logs & build
+node_modules/
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+
+# Environment & secrets (NEVER commit Firebase secrets or service account keys)
+.env
+.env.*
+!.env.example
+*serviceAccount*.json
+*firebase-adminsdk*.json
+google-credentials*.json
+.firebase/
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store

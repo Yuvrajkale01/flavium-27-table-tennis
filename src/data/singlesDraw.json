@@ -1,0 +1,2586 @@
+{
+  "id": "singles",
+  "title": "FLAVIUM '27 - TABLE TENNIS SINGLES (BOYS)",
+  "categoryLabel": "Singles Championship",
+  "subtitle": "72 Players • 16 play Round 1 (8 matches) • 56 Byes • 71 Matches",
+  "pdfUrl": "/draws/FLAVIUM-27-Singles-Draw.pdf",
+  "totalParticipants": 72,
+  "totalMatches": 71,
+  "rounds": [
+    {
+      "key": "round1",
+      "label": "Round 1",
+      "matchNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "key": "round2",
+      "label": "Round 2",
+      "matchNumbers": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "key": "round3",
+      "label": "Round 3",
+      "matchNumbers": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ]
+    },
+    {
+      "key": "prequarter",
+      "label": "Pre-quarter",
+      "matchNumbers": [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ]
+    },
+    {
+      "key": "quarterfinal",
+      "label": "Quarter-final",
+      "matchNumbers": [
+        65,
+        66,
+        67,
+        68
+      ]
+    },
+    {
+      "key": "semifinal",
+      "label": "Semi-final",
+      "matchNumbers": [
+        69,
+        70
+      ]
+    },
+    {
+      "key": "final",
+      "label": "Final",
+      "matchNumbers": [
+        71
+      ]
+    }
+  ],
+  "seeds": [
+    {
+      "group": "A",
+      "places": "1 to 17",
+      "players": 17,
+      "playR1": 2,
+      "byes": 15,
+      "seededPlayer": "Mrinal Thacker"
+    },
+    {
+      "group": "B",
+      "places": "18 to 36",
+      "players": 19,
+      "playR1": 6,
+      "byes": 13,
+      "seededPlayer": "Yash Tiwari"
+    },
+    {
+      "group": "C",
+      "places": "37 to 54",
+      "players": 18,
+      "playR1": 4,
+      "byes": 14,
+      "seededPlayer": "Naitik Jain"
+    },
+    {
+      "group": "D",
+      "places": "55 to 72",
+      "players": 18,
+      "playR1": 4,
+      "byes": 14,
+      "seededPlayer": "Yuvraj Kale"
+    }
+  ],
+  "entries": [
+    {
+      "pos": 1,
+      "name": "Mrinal Thacker",
+      "group": "A",
+      "bye": true
+    },
+    {
+      "pos": 2,
+      "name": "Rishi Khant",
+      "group": "A",
+      "bye": true
+    },
+    {
+      "pos": 3,
+      "name": "Sanmit Moundekar",
+      "group": "A",
+      "bye": true
+    },
+    {
+      "pos": 4,
+      "name": "Lakshay Agrawal",
+      "group": "A",
+      "bye": true
+    },
+    {
+      "pos": 5,
+      "name": "Aadesh Wadalkar",
+      "group": "A",
+      "bye": true
+    },
+    {
+      "pos": 6,
+      "name": "Shaurya Kumar",
+      "group": "A",
+      "bye": true
+    },
+    {
+      "pos": 7,
+      "name": "Parag Singh",
+      "group": "A",
+      "bye": true
+    },
+    {
+      "pos": 8,
+      "name": "Shukrit Paul Chowdhury",
+      "group": "A",
+      "bye": true
+    },
+    {
+      "pos": 9,
+      "name": "Tanmay Saiwal",
+      "group": "A",
+      "bye": true
+    },
+    {
+      "pos": 10,
+      "name": "Himanshu Mahendra Joshi",
+      "group": "A",
+      "bye": true
+    },
+    {
+      "pos": 11,
+      "name": "Janmesh Shah",
+      "group": "A",
+      "bye": false
+    },
+    {
+      "pos": 12,
+      "name": "Aditya Agrawal",
+      "group": "A",
+      "bye": false
+    },
+    {
+      "pos": 13,
+      "name": "Uday Bhosale",
+      "group": "A",
+      "bye": true
+    },
+    {
+      "pos": 14,
+      "name": "Ved Mistry",
+      "group": "A",
+      "bye": true
+    },
+    {
+      "pos": 15,
+      "name": "Shreyas Nair",
+      "group": "A",
+      "bye": true
+    },
+    {
+      "pos": 16,
+      "name": "Ritesh Suryakant Patil",
+      "group": "A",
+      "bye": true
+    },
+    {
+      "pos": 17,
+      "name": "Kshitij Jha",
+      "group": "A",
+      "bye": true
+    },
+    {
+      "pos": 18,
+      "name": "Rakshit Pandey",
+      "group": "B",
+      "bye": true
+    },
+    {
+      "pos": 19,
+      "name": "Kaivalya Kapole",
+      "group": "B",
+      "bye": true
+    },
+    {
+      "pos": 20,
+      "name": "Tanish Soni",
+      "group": "B",
+      "bye": true
+    },
+    {
+      "pos": 21,
+      "name": "Tanmay Dhoot",
+      "group": "B",
+      "bye": true
+    },
+    {
+      "pos": 22,
+      "name": "Netik Lodha",
+      "group": "B",
+      "bye": false
+    },
+    {
+      "pos": 23,
+      "name": "Vedant Garg",
+      "group": "B",
+      "bye": false
+    },
+    {
+      "pos": 24,
+      "name": "Nikunj Solanki",
+      "group": "B",
+      "bye": true
+    },
+    {
+      "pos": 25,
+      "name": "Aryan Prajapati",
+      "group": "B",
+      "bye": true
+    },
+    {
+      "pos": 26,
+      "name": "Arjun Nair",
+      "group": "B",
+      "bye": true
+    },
+    {
+      "pos": 27,
+      "name": "Jay Naik",
+      "group": "B",
+      "bye": true
+    },
+    {
+      "pos": 28,
+      "name": "Sarthak Salot",
+      "group": "B",
+      "bye": true
+    },
+    {
+      "pos": 29,
+      "name": "Alark Sharma",
+      "group": "B",
+      "bye": false
+    },
+    {
+      "pos": 30,
+      "name": "Atharva Sharma",
+      "group": "B",
+      "bye": false
+    },
+    {
+      "pos": 31,
+      "name": "Lakshadittya Arvindan",
+      "group": "B",
+      "bye": true
+    },
+    {
+      "pos": 32,
+      "name": "Parv Shah",
+      "group": "B",
+      "bye": true
+    },
+    {
+      "pos": 33,
+      "name": "Vishwesh Shukla",
+      "group": "B",
+      "bye": false
+    },
+    {
+      "pos": 34,
+      "name": "Neelansh Kansal",
+      "group": "B",
+      "bye": false
+    },
+    {
+      "pos": 35,
+      "name": "Sameer Patwa",
+      "group": "B",
+      "bye": true
+    },
+    {
+      "pos": 36,
+      "name": "Yash Tiwari",
+      "group": "B",
+      "bye": true
+    },
+    {
+      "pos": 37,
+      "name": "Naitik Jain",
+      "group": "C",
+      "bye": true
+    },
+    {
+      "pos": 38,
+      "name": "Chinmay Nirwan",
+      "group": "C",
+      "bye": true
+    },
+    {
+      "pos": 39,
+      "name": "Yatharth Dhoran",
+      "group": "C",
+      "bye": true
+    },
+    {
+      "pos": 40,
+      "name": "Ayushman Prusty",
+      "group": "C",
+      "bye": true
+    },
+    {
+      "pos": 41,
+      "name": "Shreyansh Jinendra Jain",
+      "group": "C",
+      "bye": false
+    },
+    {
+      "pos": 42,
+      "name": "Atharva Tanpure",
+      "group": "C",
+      "bye": false
+    },
+    {
+      "pos": 43,
+      "name": "Aayush Singh Negi",
+      "group": "C",
+      "bye": true
+    },
+    {
+      "pos": 44,
+      "name": "Nigel Menezes",
+      "group": "C",
+      "bye": true
+    },
+    {
+      "pos": 45,
+      "name": "Aabhas Suryavanshi",
+      "group": "C",
+      "bye": true
+    },
+    {
+      "pos": 46,
+      "name": "Manan Khandelwal",
+      "group": "C",
+      "bye": true
+    },
+    {
+      "pos": 47,
+      "name": "Arnav Barde",
+      "group": "C",
+      "bye": true
+    },
+    {
+      "pos": 48,
+      "name": "Dohitaksh Chaudhari",
+      "group": "C",
+      "bye": false
+    },
+    {
+      "pos": 49,
+      "name": "Arya Patkar",
+      "group": "C",
+      "bye": false
+    },
+    {
+      "pos": 50,
+      "name": "Kasim Zaidan",
+      "group": "C",
+      "bye": true
+    },
+    {
+      "pos": 51,
+      "name": "Shikhar Baluapuri",
+      "group": "C",
+      "bye": true
+    },
+    {
+      "pos": 52,
+      "name": "Vedant Maheshwari",
+      "group": "C",
+      "bye": true
+    },
+    {
+      "pos": 53,
+      "name": "Kanishk Saini",
+      "group": "C",
+      "bye": true
+    },
+    {
+      "pos": 54,
+      "name": "Sanidhya Singh Sisodiya",
+      "group": "C",
+      "bye": true
+    },
+    {
+      "pos": 55,
+      "name": "Pawas Bhardwaj",
+      "group": "D",
+      "bye": true
+    },
+    {
+      "pos": 56,
+      "name": "Trushya Marfatiya",
+      "group": "D",
+      "bye": true
+    },
+    {
+      "pos": 57,
+      "name": "Aviraj Arun Mahajan",
+      "group": "D",
+      "bye": true
+    },
+    {
+      "pos": 58,
+      "name": "Lokesh Patil",
+      "group": "D",
+      "bye": true
+    },
+    {
+      "pos": 59,
+      "name": "Kavyansh Nimawat",
+      "group": "D",
+      "bye": false
+    },
+    {
+      "pos": 60,
+      "name": "Dev Mehta",
+      "group": "D",
+      "bye": false
+    },
+    {
+      "pos": 61,
+      "name": "Vansh Faldu",
+      "group": "D",
+      "bye": true
+    },
+    {
+      "pos": 62,
+      "name": "Alok Yadav",
+      "group": "D",
+      "bye": true
+    },
+    {
+      "pos": 63,
+      "name": "Raghav Malviya",
+      "group": "D",
+      "bye": true
+    },
+    {
+      "pos": 64,
+      "name": "Rajat Shroff",
+      "group": "D",
+      "bye": true
+    },
+    {
+      "pos": 65,
+      "name": "Darsh Jaiswal",
+      "group": "D",
+      "bye": true
+    },
+    {
+      "pos": 66,
+      "name": "Harsh Savalia",
+      "group": "D",
+      "bye": false
+    },
+    {
+      "pos": 67,
+      "name": "Kavish Doshi",
+      "group": "D",
+      "bye": false
+    },
+    {
+      "pos": 68,
+      "name": "Dirgh Desai",
+      "group": "D",
+      "bye": true
+    },
+    {
+      "pos": 69,
+      "name": "Ashutosh Kaushik",
+      "group": "D",
+      "bye": true
+    },
+    {
+      "pos": 70,
+      "name": "Yash Bohra",
+      "group": "D",
+      "bye": true
+    },
+    {
+      "pos": 71,
+      "name": "Samarth Dhumal",
+      "group": "D",
+      "bye": true
+    },
+    {
+      "pos": 72,
+      "name": "Yuvraj Kale",
+      "group": "D",
+      "bye": true
+    }
+  ],
+  "matches": {
+    "1": {
+      "matchNumber": 1,
+      "roundKey": "round1",
+      "roundLabel": "Round 1",
+      "group": "A",
+      "slotA": {
+        "type": "entry",
+        "pos": 11,
+        "name": "Janmesh Shah",
+        "bye": false
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 12,
+        "name": "Aditya Agrawal",
+        "bye": false
+      },
+      "sideA": "Janmesh Shah",
+      "sideB": "Aditya Agrawal",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 14,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "2": {
+      "matchNumber": 2,
+      "roundKey": "round1",
+      "roundLabel": "Round 1",
+      "group": "B",
+      "slotA": {
+        "type": "entry",
+        "pos": 22,
+        "name": "Netik Lodha",
+        "bye": false
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 23,
+        "name": "Vedant Garg",
+        "bye": false
+      },
+      "sideA": "Netik Lodha",
+      "sideB": "Vedant Garg",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 19,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "3": {
+      "matchNumber": 3,
+      "roundKey": "round1",
+      "roundLabel": "Round 1",
+      "group": "B",
+      "slotA": {
+        "type": "entry",
+        "pos": 29,
+        "name": "Alark Sharma",
+        "bye": false
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 30,
+        "name": "Atharva Sharma",
+        "bye": false
+      },
+      "sideA": "Alark Sharma",
+      "sideB": "Atharva Sharma",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 22,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "4": {
+      "matchNumber": 4,
+      "roundKey": "round1",
+      "roundLabel": "Round 1",
+      "group": "B",
+      "slotA": {
+        "type": "entry",
+        "pos": 33,
+        "name": "Vishwesh Shukla",
+        "bye": false
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 34,
+        "name": "Neelansh Kansal",
+        "bye": false
+      },
+      "sideA": "Vishwesh Shukla",
+      "sideB": "Neelansh Kansal",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 23,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "5": {
+      "matchNumber": 5,
+      "roundKey": "round1",
+      "roundLabel": "Round 1",
+      "group": "C",
+      "slotA": {
+        "type": "entry",
+        "pos": 41,
+        "name": "Shreyansh Jinendra Jain",
+        "bye": false
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 42,
+        "name": "Atharva Tanpure",
+        "bye": false
+      },
+      "sideA": "Shreyansh Jinendra Jain",
+      "sideB": "Atharva Tanpure",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 27,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "6": {
+      "matchNumber": 6,
+      "roundKey": "round1",
+      "roundLabel": "Round 1",
+      "group": "C",
+      "slotA": {
+        "type": "entry",
+        "pos": 48,
+        "name": "Dohitaksh Chaudhari",
+        "bye": false
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 49,
+        "name": "Arya Patkar",
+        "bye": false
+      },
+      "sideA": "Dohitaksh Chaudhari",
+      "sideB": "Arya Patkar",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 30,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "7": {
+      "matchNumber": 7,
+      "roundKey": "round1",
+      "roundLabel": "Round 1",
+      "group": "D",
+      "slotA": {
+        "type": "entry",
+        "pos": 59,
+        "name": "Kavyansh Nimawat",
+        "bye": false
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 60,
+        "name": "Dev Mehta",
+        "bye": false
+      },
+      "sideA": "Kavyansh Nimawat",
+      "sideB": "Dev Mehta",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 35,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "8": {
+      "matchNumber": 8,
+      "roundKey": "round1",
+      "roundLabel": "Round 1",
+      "group": "D",
+      "slotA": {
+        "type": "entry",
+        "pos": 66,
+        "name": "Harsh Savalia",
+        "bye": false
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 67,
+        "name": "Kavish Doshi",
+        "bye": false
+      },
+      "sideA": "Harsh Savalia",
+      "sideB": "Kavish Doshi",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 38,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "9": {
+      "matchNumber": 9,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "A",
+      "slotA": {
+        "type": "entry",
+        "pos": 1,
+        "name": "Mrinal Thacker",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 2,
+        "name": "Rishi Khant",
+        "bye": true
+      },
+      "sideA": "Mrinal Thacker",
+      "sideB": "Rishi Khant",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 41,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "10": {
+      "matchNumber": 10,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "A",
+      "slotA": {
+        "type": "entry",
+        "pos": 3,
+        "name": "Sanmit Moundekar",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 4,
+        "name": "Lakshay Agrawal",
+        "bye": true
+      },
+      "sideA": "Sanmit Moundekar",
+      "sideB": "Lakshay Agrawal",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 41,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "11": {
+      "matchNumber": 11,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "A",
+      "slotA": {
+        "type": "entry",
+        "pos": 5,
+        "name": "Aadesh Wadalkar",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 6,
+        "name": "Shaurya Kumar",
+        "bye": true
+      },
+      "sideA": "Aadesh Wadalkar",
+      "sideB": "Shaurya Kumar",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 42,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "12": {
+      "matchNumber": 12,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "A",
+      "slotA": {
+        "type": "entry",
+        "pos": 7,
+        "name": "Parag Singh",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 8,
+        "name": "Shukrit Paul Chowdhury",
+        "bye": true
+      },
+      "sideA": "Parag Singh",
+      "sideB": "Shukrit Paul Chowdhury",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 42,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "13": {
+      "matchNumber": 13,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "A",
+      "slotA": {
+        "type": "entry",
+        "pos": 9,
+        "name": "Tanmay Saiwal",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 10,
+        "name": "Himanshu Mahendra Joshi",
+        "bye": true
+      },
+      "sideA": "Tanmay Saiwal",
+      "sideB": "Himanshu Mahendra Joshi",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 43,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "14": {
+      "matchNumber": 14,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "A",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 1
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 13,
+        "name": "Uday Bhosale",
+        "bye": true
+      },
+      "sideA": null,
+      "sideB": "Uday Bhosale",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 43,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "15": {
+      "matchNumber": 15,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "A",
+      "slotA": {
+        "type": "entry",
+        "pos": 14,
+        "name": "Ved Mistry",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 15,
+        "name": "Shreyas Nair",
+        "bye": true
+      },
+      "sideA": "Ved Mistry",
+      "sideB": "Shreyas Nair",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 44,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "16": {
+      "matchNumber": 16,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "A",
+      "slotA": {
+        "type": "entry",
+        "pos": 16,
+        "name": "Ritesh Suryakant Patil",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 17,
+        "name": "Kshitij Jha",
+        "bye": true
+      },
+      "sideA": "Ritesh Suryakant Patil",
+      "sideB": "Kshitij Jha",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 44,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "17": {
+      "matchNumber": 17,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "B",
+      "slotA": {
+        "type": "entry",
+        "pos": 18,
+        "name": "Rakshit Pandey",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 19,
+        "name": "Kaivalya Kapole",
+        "bye": true
+      },
+      "sideA": "Rakshit Pandey",
+      "sideB": "Kaivalya Kapole",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 45,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "18": {
+      "matchNumber": 18,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "B",
+      "slotA": {
+        "type": "entry",
+        "pos": 20,
+        "name": "Tanish Soni",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 21,
+        "name": "Tanmay Dhoot",
+        "bye": true
+      },
+      "sideA": "Tanish Soni",
+      "sideB": "Tanmay Dhoot",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 45,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "19": {
+      "matchNumber": 19,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "B",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 2
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 24,
+        "name": "Nikunj Solanki",
+        "bye": true
+      },
+      "sideA": null,
+      "sideB": "Nikunj Solanki",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 46,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "20": {
+      "matchNumber": 20,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "B",
+      "slotA": {
+        "type": "entry",
+        "pos": 25,
+        "name": "Aryan Prajapati",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 26,
+        "name": "Arjun Nair",
+        "bye": true
+      },
+      "sideA": "Aryan Prajapati",
+      "sideB": "Arjun Nair",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 46,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "21": {
+      "matchNumber": 21,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "B",
+      "slotA": {
+        "type": "entry",
+        "pos": 27,
+        "name": "Jay Naik",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 28,
+        "name": "Sarthak Salot",
+        "bye": true
+      },
+      "sideA": "Jay Naik",
+      "sideB": "Sarthak Salot",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 47,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "22": {
+      "matchNumber": 22,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "B",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 3
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 31,
+        "name": "Lakshadittya Arvindan",
+        "bye": true
+      },
+      "sideA": null,
+      "sideB": "Lakshadittya Arvindan",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 47,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "23": {
+      "matchNumber": 23,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "B",
+      "slotA": {
+        "type": "entry",
+        "pos": 32,
+        "name": "Parv Shah",
+        "bye": true
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 4
+      },
+      "sideA": "Parv Shah",
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 48,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "24": {
+      "matchNumber": 24,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "B",
+      "slotA": {
+        "type": "entry",
+        "pos": 35,
+        "name": "Sameer Patwa",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 36,
+        "name": "Yash Tiwari",
+        "bye": true
+      },
+      "sideA": "Sameer Patwa",
+      "sideB": "Yash Tiwari",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 48,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "25": {
+      "matchNumber": 25,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "C",
+      "slotA": {
+        "type": "entry",
+        "pos": 37,
+        "name": "Naitik Jain",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 38,
+        "name": "Chinmay Nirwan",
+        "bye": true
+      },
+      "sideA": "Naitik Jain",
+      "sideB": "Chinmay Nirwan",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 49,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "26": {
+      "matchNumber": 26,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "C",
+      "slotA": {
+        "type": "entry",
+        "pos": 39,
+        "name": "Yatharth Dhoran",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 40,
+        "name": "Ayushman Prusty",
+        "bye": true
+      },
+      "sideA": "Yatharth Dhoran",
+      "sideB": "Ayushman Prusty",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 49,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "27": {
+      "matchNumber": 27,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "C",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 5
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 43,
+        "name": "Aayush Singh Negi",
+        "bye": true
+      },
+      "sideA": null,
+      "sideB": "Aayush Singh Negi",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 50,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "28": {
+      "matchNumber": 28,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "C",
+      "slotA": {
+        "type": "entry",
+        "pos": 44,
+        "name": "Nigel Menezes",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 45,
+        "name": "Aabhas Suryavanshi",
+        "bye": true
+      },
+      "sideA": "Nigel Menezes",
+      "sideB": "Aabhas Suryavanshi",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 50,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "29": {
+      "matchNumber": 29,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "C",
+      "slotA": {
+        "type": "entry",
+        "pos": 46,
+        "name": "Manan Khandelwal",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 47,
+        "name": "Arnav Barde",
+        "bye": true
+      },
+      "sideA": "Manan Khandelwal",
+      "sideB": "Arnav Barde",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 51,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "30": {
+      "matchNumber": 30,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "C",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 6
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 50,
+        "name": "Kasim Zaidan",
+        "bye": true
+      },
+      "sideA": null,
+      "sideB": "Kasim Zaidan",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 51,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "31": {
+      "matchNumber": 31,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "C",
+      "slotA": {
+        "type": "entry",
+        "pos": 51,
+        "name": "Shikhar Baluapuri",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 52,
+        "name": "Vedant Maheshwari",
+        "bye": true
+      },
+      "sideA": "Shikhar Baluapuri",
+      "sideB": "Vedant Maheshwari",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 52,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "32": {
+      "matchNumber": 32,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "C",
+      "slotA": {
+        "type": "entry",
+        "pos": 53,
+        "name": "Kanishk Saini",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 54,
+        "name": "Sanidhya Singh Sisodiya",
+        "bye": true
+      },
+      "sideA": "Kanishk Saini",
+      "sideB": "Sanidhya Singh Sisodiya",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 52,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "33": {
+      "matchNumber": 33,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "D",
+      "slotA": {
+        "type": "entry",
+        "pos": 55,
+        "name": "Pawas Bhardwaj",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 56,
+        "name": "Trushya Marfatiya",
+        "bye": true
+      },
+      "sideA": "Pawas Bhardwaj",
+      "sideB": "Trushya Marfatiya",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 53,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "34": {
+      "matchNumber": 34,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "D",
+      "slotA": {
+        "type": "entry",
+        "pos": 57,
+        "name": "Aviraj Arun Mahajan",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 58,
+        "name": "Lokesh Patil",
+        "bye": true
+      },
+      "sideA": "Aviraj Arun Mahajan",
+      "sideB": "Lokesh Patil",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 53,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "35": {
+      "matchNumber": 35,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "D",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 7
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 61,
+        "name": "Vansh Faldu",
+        "bye": true
+      },
+      "sideA": null,
+      "sideB": "Vansh Faldu",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 54,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "36": {
+      "matchNumber": 36,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "D",
+      "slotA": {
+        "type": "entry",
+        "pos": 62,
+        "name": "Alok Yadav",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 63,
+        "name": "Raghav Malviya",
+        "bye": true
+      },
+      "sideA": "Alok Yadav",
+      "sideB": "Raghav Malviya",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 54,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "37": {
+      "matchNumber": 37,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "D",
+      "slotA": {
+        "type": "entry",
+        "pos": 64,
+        "name": "Rajat Shroff",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 65,
+        "name": "Darsh Jaiswal",
+        "bye": true
+      },
+      "sideA": "Rajat Shroff",
+      "sideB": "Darsh Jaiswal",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 55,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "38": {
+      "matchNumber": 38,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "D",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 8
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 68,
+        "name": "Dirgh Desai",
+        "bye": true
+      },
+      "sideA": null,
+      "sideB": "Dirgh Desai",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 55,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "39": {
+      "matchNumber": 39,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "D",
+      "slotA": {
+        "type": "entry",
+        "pos": 69,
+        "name": "Ashutosh Kaushik",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 70,
+        "name": "Yash Bohra",
+        "bye": true
+      },
+      "sideA": "Ashutosh Kaushik",
+      "sideB": "Yash Bohra",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 56,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "40": {
+      "matchNumber": 40,
+      "roundKey": "round2",
+      "roundLabel": "Round 2",
+      "group": "D",
+      "slotA": {
+        "type": "entry",
+        "pos": 71,
+        "name": "Samarth Dhumal",
+        "bye": true
+      },
+      "slotB": {
+        "type": "entry",
+        "pos": 72,
+        "name": "Yuvraj Kale",
+        "bye": true
+      },
+      "sideA": "Samarth Dhumal",
+      "sideB": "Yuvraj Kale",
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 56,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "41": {
+      "matchNumber": 41,
+      "roundKey": "round3",
+      "roundLabel": "Round 3",
+      "group": "A",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 9
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 10
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 57,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "42": {
+      "matchNumber": 42,
+      "roundKey": "round3",
+      "roundLabel": "Round 3",
+      "group": "A",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 11
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 12
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 57,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "43": {
+      "matchNumber": 43,
+      "roundKey": "round3",
+      "roundLabel": "Round 3",
+      "group": "A",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 13
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 14
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 58,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "44": {
+      "matchNumber": 44,
+      "roundKey": "round3",
+      "roundLabel": "Round 3",
+      "group": "A",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 15
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 16
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 58,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "45": {
+      "matchNumber": 45,
+      "roundKey": "round3",
+      "roundLabel": "Round 3",
+      "group": "B",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 17
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 18
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 59,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "46": {
+      "matchNumber": 46,
+      "roundKey": "round3",
+      "roundLabel": "Round 3",
+      "group": "B",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 19
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 20
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 59,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "47": {
+      "matchNumber": 47,
+      "roundKey": "round3",
+      "roundLabel": "Round 3",
+      "group": "B",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 21
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 22
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 60,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "48": {
+      "matchNumber": 48,
+      "roundKey": "round3",
+      "roundLabel": "Round 3",
+      "group": "B",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 23
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 24
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 60,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "49": {
+      "matchNumber": 49,
+      "roundKey": "round3",
+      "roundLabel": "Round 3",
+      "group": "C",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 25
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 26
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 61,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "50": {
+      "matchNumber": 50,
+      "roundKey": "round3",
+      "roundLabel": "Round 3",
+      "group": "C",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 27
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 28
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 61,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "51": {
+      "matchNumber": 51,
+      "roundKey": "round3",
+      "roundLabel": "Round 3",
+      "group": "C",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 29
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 30
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 62,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "52": {
+      "matchNumber": 52,
+      "roundKey": "round3",
+      "roundLabel": "Round 3",
+      "group": "C",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 31
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 32
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 62,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "53": {
+      "matchNumber": 53,
+      "roundKey": "round3",
+      "roundLabel": "Round 3",
+      "group": "D",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 33
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 34
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 63,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "54": {
+      "matchNumber": 54,
+      "roundKey": "round3",
+      "roundLabel": "Round 3",
+      "group": "D",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 35
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 36
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 63,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "55": {
+      "matchNumber": 55,
+      "roundKey": "round3",
+      "roundLabel": "Round 3",
+      "group": "D",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 37
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 38
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 64,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "56": {
+      "matchNumber": 56,
+      "roundKey": "round3",
+      "roundLabel": "Round 3",
+      "group": "D",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 39
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 40
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 64,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "57": {
+      "matchNumber": 57,
+      "roundKey": "prequarter",
+      "roundLabel": "Pre-quarter",
+      "group": "A",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 41
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 42
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 65,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "58": {
+      "matchNumber": 58,
+      "roundKey": "prequarter",
+      "roundLabel": "Pre-quarter",
+      "group": "A",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 43
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 44
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 65,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "59": {
+      "matchNumber": 59,
+      "roundKey": "prequarter",
+      "roundLabel": "Pre-quarter",
+      "group": "B",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 45
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 46
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 66,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "60": {
+      "matchNumber": 60,
+      "roundKey": "prequarter",
+      "roundLabel": "Pre-quarter",
+      "group": "B",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 47
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 48
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 66,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "61": {
+      "matchNumber": 61,
+      "roundKey": "prequarter",
+      "roundLabel": "Pre-quarter",
+      "group": "C",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 49
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 50
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 67,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "62": {
+      "matchNumber": 62,
+      "roundKey": "prequarter",
+      "roundLabel": "Pre-quarter",
+      "group": "C",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 51
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 52
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 67,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "63": {
+      "matchNumber": 63,
+      "roundKey": "prequarter",
+      "roundLabel": "Pre-quarter",
+      "group": "D",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 53
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 54
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 68,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "64": {
+      "matchNumber": 64,
+      "roundKey": "prequarter",
+      "roundLabel": "Pre-quarter",
+      "group": "D",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 55
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 56
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 68,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "65": {
+      "matchNumber": 65,
+      "roundKey": "quarterfinal",
+      "roundLabel": "Quarter-final",
+      "group": "A",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 57
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 58
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 69,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "66": {
+      "matchNumber": 66,
+      "roundKey": "quarterfinal",
+      "roundLabel": "Quarter-final",
+      "group": "B",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 59
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 60
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 69,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "67": {
+      "matchNumber": 67,
+      "roundKey": "quarterfinal",
+      "roundLabel": "Quarter-final",
+      "group": "C",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 61
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 62
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 70,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "68": {
+      "matchNumber": 68,
+      "roundKey": "quarterfinal",
+      "roundLabel": "Quarter-final",
+      "group": "D",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 63
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 64
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 70,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "69": {
+      "matchNumber": 69,
+      "roundKey": "semifinal",
+      "roundLabel": "Semi-final",
+      "group": "KNOCKOUT",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 65
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 66
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 71,
+      "nextSlot": "A",
+      "updatedAt": null
+    },
+    "70": {
+      "matchNumber": 70,
+      "roundKey": "semifinal",
+      "roundLabel": "Semi-final",
+      "group": "KNOCKOUT",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 67
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 68
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": 71,
+      "nextSlot": "B",
+      "updatedAt": null
+    },
+    "71": {
+      "matchNumber": 71,
+      "roundKey": "final",
+      "roundLabel": "Final",
+      "group": "KNOCKOUT",
+      "slotA": {
+        "type": "winner",
+        "fromMatch": 69
+      },
+      "slotB": {
+        "type": "winner",
+        "fromMatch": 70
+      },
+      "sideA": null,
+      "sideB": null,
+      "status": "upcoming",
+      "scoreA": "",
+      "scoreB": "",
+      "setsText": "",
+      "tableLabel": "",
+      "winner": null,
+      "winnerName": null,
+      "nextMatch": null,
+      "nextSlot": null,
+      "updatedAt": null
+    }
+  },
+  "champion": null,
+  "updatedAt": null
+}
